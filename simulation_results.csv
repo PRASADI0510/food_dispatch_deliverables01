@@ -1,0 +1,10 @@
+Order ID,Wait Time (min),Delivery Time (min),Total Time (min)
+Order-1,0.0,14.13,14.13
+Order-2,0.0,21.05,21.05
+Order-4,2.58,10.45,13.02
+Order-3,0.0,23.38,23.38
+Order-5,9.13,10.4,19.52
+Order-6,5.97,12.98,18.95
+Order-7,6.96,18.17,25.13
+Order-9,4.71,10.1,14.81
+Order-8,6.65,18.84,25.49

@@ -1,0 +1,11 @@
+Order ID,Restaurant,Customer Location,Distance (km),Preparation Time (min),Order Time (min)
+ORD001,KFC,Negombo,12.79,11,30
+ORD002,Burger King,Matara,7.87,14,57
+ORD003,Burger King,Kandy,12.04,12,40
+ORD004,Domino’s,Kandy,5.18,7,16
+ORD005,KFC,Negombo,4.87,11,51
+ORD006,Domino’s,Matara,6.58,6,52
+ORD007,Domino’s,Matara,10.91,14,58
+ORD008,KFC,Galle,7.93,13,49
+ORD009,Burger King,Negombo,8.71,20,32
+ORD010,KFC,Negombo,5.2,6,25
